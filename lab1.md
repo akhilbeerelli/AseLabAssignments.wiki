@@ -1,2 +1,19 @@
 ### question1:
 UML Class diagram for the below scenario: Chat application: A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group.
+### answer:![UML class diagram](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/uml.PNG)
+
+### question2:
+Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+### answer: ![board](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/board1.PNG)
+
+![3 iterations](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/milesstones.PNG)
+
+![graph with milestone1](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone1.PNG)
+
+![grapth with milestone2](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone2.PNG)
+
+![graph with milestone3](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone3.PNG)
+
+
+
+
