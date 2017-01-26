@@ -14,6 +14,8 @@ Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and s
 
 ![graph with milestone3](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone3.PNG)
 
+![list of issues](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/list%20of%20issues.PNG)
+
 
 
 
