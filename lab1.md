@@ -6,19 +6,19 @@ UML Class diagram for the below scenario: Chat application: A user can create an
 Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 ### answer: Board screenshot ![board](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/board1.PNG)
 
-3 iterations screenshot
+###3 iterations screenshot
 ![3 iterations](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/milesstones.PNG)
 
-graph till milestone1
+###graph till milestone1
 ![graph with milestone1](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone1.PNG)
 
-graph till milestone2
+###graph till milestone2
 ![grapth with milestone2](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone2.PNG)
 
-graph till milestone3
+###graph till milestone3
 ![graph with milestone3](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/graphmilestone3.PNG)
 
-list of issues
+###list of issues
 ![list of issues](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/Documentation/screenshot/list%20of%20issues.PNG)
 
 
