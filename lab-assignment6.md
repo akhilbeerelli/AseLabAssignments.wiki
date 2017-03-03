@@ -2,8 +2,6 @@
 ##Screen shots:
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/game1.png)
 
-![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/game2.png)
-
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/game3.png)
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/game4.png)
@@ -29,16 +27,20 @@ Android maps(with marker) developed and deployed on smart watch emulator:
 EMULATOR AND CODE DESIGN:
 ![emulator and code design](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/code%20with%20map.PNG)
 
-CODE AND DESIGN
+CODE AND DESIGN:
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/app%20with%20code.PNG)
 
 MARKER:
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519140.png)
 
 QUIT OPTION:
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519017.png)
 
 MAP :
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519011.png)
 
 APP Screenshot:
