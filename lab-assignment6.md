@@ -31,6 +31,14 @@ CODE AND DESIGN:
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/app%20with%20code.PNG)
 
+MAP :
+
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519011.png)
+
+APP Screenshot:
+
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519082.png)
+
 MARKER:
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519140.png)
@@ -39,10 +47,3 @@ QUIT OPTION:
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519017.png)
 
-MAP :
-
-![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519011.png)
-
-APP Screenshot:
-
-![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab6/Documents/Screenshot_1488519082.png)
