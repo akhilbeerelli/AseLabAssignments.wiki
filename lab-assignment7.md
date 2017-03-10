@@ -19,4 +19,18 @@ This application contains mainly Login and Registration Page, Home Page where us
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
 **Web View:**
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebHome.jpg)
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLogin.jpg)
 
+**Android View:**
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Login.jpg)
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Home.jpg)
+
+In the login page if the user has not entered any values or entered invalid email id then the validation will be thrown to user.
+
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLoginNull.jpg)
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLoginInvalidEmail.jpg)
+
+New users can register from home page or login page (New Users Register Here). The user can to enter Name,Email Id,Password for successful user creation. If the user has not entered any details then validation will be thrown.
+
+**web view**
