@@ -20,6 +20,7 @@ This application contains mainly Login and Registration Page, Home Page where us
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
 **Web View:**
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebHome.jpg)
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLogin.jpg)
