@@ -14,27 +14,32 @@ The application my@ConnectFriends is a Chat Application where user can add frien
 This application contains mainly Login and Registration Page, Home Page where user can manage Friends. The in-detail view of application is explained below.
 
 **Wireframes:**
+
 ![wireframes](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Login%20(2).jpg)
 
 Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
 
 **Web View:**
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebHome.jpg)
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLogin.jpg)
 
 **Android View:** 
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Login.jpg)
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Home.jpg)
 
 In the login page if the user has not entered any values or entered invalid email id then the validation will be thrown to user.
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLoginNull.jpg)
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebLoginInvalidEmail.jpg)
 
 New users can register from home page or login page (New Users Register Here). The user can to enter Name,Email Id,Password for successful user creation. If the user has not entered any details then validation will be thrown.
 
 **web view**
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebReg.jpg)
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/WebRegNull.jpg)
@@ -78,11 +83,13 @@ If the user clicks on Search Friends, he will be redirected to a page where all 
 In the side-menu if the user clicks on Settings he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on Logout the session will close and he will be again redirected to home page.
 
 **Web View**
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/SideMenu.jpg)
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Profile.jpg)
 
 **Android View**
+
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Profile.jpg)
 
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab7/Documentation/Android%20Menu.jpg)
