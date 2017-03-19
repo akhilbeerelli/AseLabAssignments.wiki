@@ -1,4 +1,9 @@
 **## YSlow:** is a tool that analyses your page and tells you why it's slow. You can significantly reduce the page loading times and improve the user experience by running the tool and implementing its checklist-style suggestions. It also happens to be free and open source.
+ 
+**Application Description:**
+ 
+The application **my@ConnectFriends** is a Chat Application where user can add friends and view already existing friends. The user can call or mail or text to Friends using this application. To develop this application used **Firebase**, which is used to develop high-quality apps. We can develop cloud messaging using Firebase.
+This application contains mainly Login and Registration Page, Home Page where user can manage Friends. The in-detail view of application is explained below.
 
 **## Screenshots of all htmls using ylsow:**
 Below is the screenshot sign up page using yslow 
