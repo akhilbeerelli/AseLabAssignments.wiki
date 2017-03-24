@@ -1,1 +1,19 @@
-hello
+Objective
+
+Using Node.js Express Framework, the below tasks are achieved.
+
+1. Create a Private REST service that is Mashup of at least two public REST services.
+2. Use this private web service in your web/mobile/hybrid application
+3. Try to use a different web service and create some good use case
+4. Application should have good UI/UX. 
+The API's which are used for Mash up are Spofity API and Alchemy Data News API.
+
+Software/Tools Used
+
+Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
+API's Used
+
+Alchemy News API: Highly targeted search, trend analysis and historical access to news and blog content. Spotify API: This API is used to fetch data from the Spotify music catalog and manage user’s playlists and saved music.
+Application Description
+
+The application is about creating Private REST Service using Mash up of two public service i.e. Alchemy News API and Spotify API. In **server.js** server is created using **http.CreateServer** and listen for requests. Request is came from browser and response is sent back to same browser. In **client.js** start 'html' (**path: '/index.html'**) file is given and the callback response is handled (**var req = http.request(options, callback);**)
