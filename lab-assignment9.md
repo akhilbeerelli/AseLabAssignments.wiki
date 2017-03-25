@@ -46,5 +46,13 @@ JSON Output for the word search 'India'
 For example, if the users gives keyword 'heart' and click on Go button then this keyword is sent to Alchemy API to fetch all the headlines related it. The fetched headlines are displayed in the text-area as show below.
 
 Word Search to get top News from Alchemy API
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/News%20Alchemy.jpg)
 
+The data is sent to Spotify API which reads every word in the headlines and returns the songs along with album name,artist etc. as shown below.
+The below is the spotify API URL to which each and every word from news is sent and music album is fetched as response.
+
+https://api.spotify.com/v1/search?type=track&limit=10&q=track:keyword (keyword: words that are fetched from Alchemy News)
+
+Private Rest API Call for Spotify API
+Spotify API invocation from Private Rest![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
 
