@@ -58,3 +58,19 @@ Spotify API invocation from Private Rest![](https://github.com/akhilbeerelli/Ase
 JSON Output
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON.jpg)
 
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON%20Parser2.jpg)
+Based on words Music Library is returned using Spotify API
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20Results.jpg)
+
+
+To add these suggested songs into Spotify playlist then the user has to click on **_Create Spotify Playlist from suggested list_** button which will be redirected to Spotify login page.
+Spotify Sign Up/Sign In to Add Playlist
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20Playlist%20Add.jpg)
+
+Spotify Login In Page to Add Playlist
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20Login.jpg)
+
+
+If the user logged in successfully then the displayed playlist will be added in Spotify.
+Spotify Playlist is Added Successfully
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20playlist.jpg)
