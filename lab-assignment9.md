@@ -55,4 +55,6 @@ https://api.spotify.com/v1/search?type=track&limit=10&q=track:keyword (keyword: 
 
 Private Rest API Call for Spotify API
 Spotify API invocation from Private Rest![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
+JSON Output
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON.jpg)
 
