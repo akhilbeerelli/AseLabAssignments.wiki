@@ -39,7 +39,8 @@ https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=no
 
 Private Rest API Call for Alchemy News API
                       Alchemy News API invocation from Private Rest
-![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON%20Parser.jpg)
+(https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
+
 
 JSON Output for the word search 'India'
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/JSONParser.jpg)
@@ -54,7 +55,9 @@ The below is the spotify API URL to which each and every word from news is sent 
 https://api.spotify.com/v1/search?type=track&limit=10&q=track:keyword (keyword: words that are fetched from Alchemy News)
 
 Private Rest API Call for Spotify API
-Spotify API invocation from Private Rest![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
+Spotify API invocation from Private Rest![]
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON%20Parser.jpg)
+
 JSON Output
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20JSON.jpg)
 
