@@ -39,7 +39,7 @@ https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=no
 
 Private Rest API Call for Alchemy News API
                       Alchemy News API invocation from Private Rest
-(https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
 
 
 JSON Output for the word search 'India'
