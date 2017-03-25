@@ -26,4 +26,6 @@ The application is about creating Private REST Service using Mash up of two publ
 Once the server is started, index.html has to be executed which displays below login page where the user has to enter valid details. Once the user is logged in successfully he will be redirected to home page.
                                                 Login Page
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Home.jpg)
+                                               Home Page
+
 
