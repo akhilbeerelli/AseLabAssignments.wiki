@@ -19,3 +19,11 @@ Application Description
 The application is about creating Private REST Service using Mash up of two public service i.e. Alchemy News API and Spotify API. In **server.js** server is created using **http.CreateServer** and listen for requests. Request is came from browser and response is sent back to same browser. In **client.js** start 'html' (**path: '/index.html'**) file is given and the callback response is handled (**var req = http.request(options, callback);**)
                                        Server.js where connection is started
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Start%20Server.jpg)
+
+                            Client.js which starts index.html and handles callback responses
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Client%20Index.jpg)
+ 
+Once the server is started, index.html has to be executed which displays below login page where the user has to enter valid details. Once the user is logged in successfully he will be redirected to home page.
+                                                Login Page
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Home.jpg)
+
