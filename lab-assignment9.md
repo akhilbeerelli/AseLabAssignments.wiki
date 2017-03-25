@@ -26,6 +26,25 @@ The application is about creating Private REST Service using Mash up of two publ
 Once the server is started, index.html has to be executed which displays below login page where the user has to enter valid details. Once the user is logged in successfully he will be redirected to home page.
                                                 Login Page
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Home.jpg)
-                                               Home Page
+                                                Home Page
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/Spotify%20Home.jpg)
+
+
+The two API's that are used here to perform Mashup are **_Alchemy News API_** and **_Spotlight Music API_**.This application helps in creating music playlists from Spotify based on what is happening in the news that is extracted from Alchemy.
+In the home page search button the user enter few keywords of news they are interested in. This information is sent to the Alchemy API which checks the news articles that are related to these keywords and returns the titles to those articles. The news titles are then parsed and inserted into Spotify API that finds songs with titles that match to each and every word in the news titles.
+
+The below is the API URL to which the keyword is parsed and the top news is fetched.
+
+https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=now-1d&end=now&count=5&q.enriched.url.enrichedTitle.keywords.keyword.text=searchkey&return=enriched.url.url,enriched.url.title&apikey=secretkey (secretkey: client_id ; searchkey: keyword entered in search)
+
+Private Rest API Call for Alchemy News API
+                      Alchemy News API invocation from Private Rest
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/AlchemyJSON%20Code.jpg)
+
+JSON Output for the word search 'India'
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab9/Documentation/JSONParser.jpg)
+For example, if the users gives keyword 'heart' and click on Go button then this keyword is sent to Alchemy API to fetch all the headlines related it. The fetched headlines are displayed in the text-area as show below.
+
+Word Search to get top News from Alchemy API
 
 
