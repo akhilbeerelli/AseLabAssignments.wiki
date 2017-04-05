@@ -38,3 +38,8 @@ Update Details Screen where Salary and Address is changed
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab10/Documention/Update%20Screen.jpg)
 Updated details in Home Screen
 ![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab10/Documention/Updated%20Home.jpg)
+Admin can also delete the user from the Home screen, the deleted user is also removed from Mongo DB and the user is not displayed in Home screen.
+Delete Link in Home Screen
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab10/Documention/Delete%20Home.jpg)
+Home Screen after deleting user
+![](https://github.com/akhilbeerelli/AseLabAssignments/blob/master/lab10/Documention/After%20Del%20Home.jpg)
